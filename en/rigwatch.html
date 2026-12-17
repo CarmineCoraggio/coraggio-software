@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RigWatch | Coraggio Software</title>
+  <meta name="description" content="RigWatch combines Arduino and Python to read temperature and humidity over a serial connection and enable remote control.">
+  <meta property="og:title" content="RigWatch | Coraggio Software">
+  <meta property="og:description" content="RigWatch combines Arduino and Python to read temperature and humidity over a serial connection and enable remote control.">
+  <link rel="alternate" hreflang="en" href="rigwatch.html">
+  <link rel="alternate" hreflang="it" href="../rigwatch.html">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenuto">Skip to content</a>
+<header class="header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">C</span>Coraggio Software</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html#progetti">Projects</a>
+      <a href="profilo.html">Profile</a>
+      <a href="curriculum.html">Résumé</a>
+      <a href="laboratorio.html">Lab</a>
+    </nav>
+    <div class="preferences">
+      <a class="button language" href="../rigwatch.html" lang="it" hreflang="it" aria-label="Italiano">IT</a>
+      <button class="theme" type="button" aria-pressed="false" hidden><span aria-hidden="true">◐</span> Dark theme</button>
+    </div>
+  </div>
+</header>
+<main id="contenuto" tabindex="-1">
+  <article class="wrap inner">
+    <a class="back" href="index.html#progetti">Back to projects</a>
+    <div class="reading">
+      <h1>RigWatch</h1>
+      <p class="lead">RigWatch combines Arduino and Python to read temperature and humidity over a serial connection and enable remote control.</p>
+      <p class="category">Python · Arduino · Serial</p>
+      <section>
+        <h2>Workflow at a glance</h2>
+        <ol class="case-flow"><li>Arduino readings</li><li>Serial exchange</li><li>Python monitoring</li></ol>
+      </section>
+      <section><h2>Implemented features</h2><ul><li>Reading temperature and humidity</li><li>Serial communication between Arduino and Python</li><li>Remote control</li></ul></section>
+      <section><h2>Technical overview</h2><p>The serial link connects measurements captured by the hardware to the Python application. Monitoring and control represent two distinct flows.</p></section>
+      <section>
+        <h2>From sensor reading to application</h2>
+        <p>Arduino acquires temperature and humidity readings. The serial connection carries them to Python for monitoring. Remote control adds a second flow for commands.</p>
+      </section>
+      <section>
+        <h2>How to check the integration</h2>
+        <p>Compare the values shown by the application with the serial output. Then disconnect the device and check how monitoring and control each recover.</p>
+      </section>
+      <section><h2>Pending verification or documentation</h2><p>Disconnect handling and the scope of remote control still need to be checked on a real setup.</p></section>
+      <p class="note">Features are based on the project description. Release status remains unconfirmed.</p>
+      <a href="laboratorio.html#rigwatch">Test scenario in the lab</a>
+    </div>
+  </article>
+</main>
+<footer class="footer">
+  <div class="wrap foot">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">C</span>Coraggio Software</a>
+    <nav aria-label="Information"><a href="contatti.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</footer>
+</body>
+</html>
